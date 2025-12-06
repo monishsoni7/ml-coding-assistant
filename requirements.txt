@@ -1,0 +1,6 @@
+pysqlite3-binary
+streamlit
+crewai
+langchain
+langchain_ollama
+langchain_community
